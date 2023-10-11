@@ -1,10 +1,11 @@
-# Sprint Planing 1st iteration (03-03-2022)
+# Sprint Planing 1st iteration (04-10-2023)
 
 | Assistant  | Role  |  
 |---|---|
-| XXXXX  | Developer  |   
-| XXXXX |  Front-End Expert |  
-| XXXXX |  Scrum Master |  
+| Samer | Developer |   
+| Ruben |  Developer |  
+| Alex |  Developer |   
+| Catalin |  Scrum Master |  
 
 
 ## Spring Planing Overview
@@ -16,6 +17,9 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 
 | Team Member  | Overall Task Desription  |  
 |---|---|
-| XXXXX  | Task Description  |   
-| XXXXX |  Task Description |  
-| XXXXX |  Task Description |  
+| Everyone |  Database schema creation |
+| Everyone |  Picking of development technologies |  
+| Samer | Front-end development |   
+| Ruben |  Front-end development |  
+| Alex |  SQL database creation |   
+| Catalin |  Backend development |  
