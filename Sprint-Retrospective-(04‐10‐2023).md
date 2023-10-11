@@ -1,4 +1,4 @@
-# Sprint Retrospective Title (15-06-2022)
+# Sprint 1 Retrospective (15-06-2022)
 
 | Assistant  | Role  |  
 |---|---|
