@@ -2,11 +2,10 @@
 
 | Assistant  | Role  |  
 |---|---|
-| Robert Dragos Trif Apoltan  | Developer  |   
-| Sara Serrano Curdi  | Developer  |   
-| Diego Martínez De Sanjuan  | Developer  |   
-| Víctor Mateu López |  Scrum Master |  
-| Mihai Catalin Doja | Developer |  
+| Samer | Developer |   
+| Ruben |  Developer |  
+| Alex |  Developer |   
+| Catalin |  Scrum Master |  
 
 ## Retrospective Overview 
 
