@@ -3,10 +3,9 @@
 | Assistant  | Role  |  
 |---|---|
 
-| Victor | Developer |   
-| Sara |  Developer |  
-| Diego |  Developer |  
-| Robert |  Developer |  
+| Samer | Developer |   
+| Ruben |  Developer |  
+| Alex |  Developer |   
 | Catalin |  Scrum Master |  
 
 ## Problems/Difficulties
