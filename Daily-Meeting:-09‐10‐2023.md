@@ -21,7 +21,7 @@
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| T |  | _Team_ | 09-10-2023|
+| T | Correction of the database schema | _Team_ | 09-10-2023|
 | D | Decision to use NodeJS to build a backend with a restful api | _Team_ | 09-10-2023|
 | D | Decision to use React to develop the frontend webpage | _Team_ | 09-10-2023|
 | D | Catalin will do the backend of the app | _Team / Scrum Master_ | 09-10-2023|
