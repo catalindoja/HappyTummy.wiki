@@ -12,7 +12,6 @@
 | Problem  | Task  | Owner | Description |
 |---|---|---|---|
 | _P1_ | Database design | _Team_ | _The team needs to define some of the database structure before the coding stage_|
-| _P1_ | Coding | _Team_ | _The team needs to code the login and register for now_|
 
 
 ## Actions
