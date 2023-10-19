@@ -1,0 +1,29 @@
+# Daily Meeting: 09-10-2023
+
+| Assistant  | Role  |  
+|---|---|
+
+| Samer | Developer |   
+| Ruben |  Developer |  
+| Alex |  Developer |   
+| Catalin |  Scrum Master |  
+
+
+## Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+| _P1_ | Database design | _Team_ | _Correction of the database schema_|
+| _P1_ | Database design | _Team_ | _Deciding once and for all the technologies to be used_|
+
+
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T |  | _Team_ | 09-10-2023|
+| D | Decision to use NodeJS to build a backend with a restful api | _Team_ | 09-10-2023|
+| D | Decision to use React to develop the frontend webpage | _Team_ | 09-10-2023|
+
+T: Task
+D: Decision
+I: Information
