@@ -14,8 +14,8 @@
 |---|---|---|---|
 | _P1_ | Coding | _Samer and Ruben_ | _Work on the React webpage_|
 | _P2_ | Coding | _Alex_ | _Design the webpage a bit and creating logos for it_|
-| _P2_ | Coding | _Alex_ | _Create the document for the presentation on 30th_|
-| _P3_ | Coding | _Catalin_ | _Implement the backend API in NodeJS_|
+| _P3_ | Coding | _Alex_ | _Create the document for the presentation on 30th_|
+| _P4_ | Coding | _Catalin_ | _Implement the backend API in NodeJS_|
 
 
 
