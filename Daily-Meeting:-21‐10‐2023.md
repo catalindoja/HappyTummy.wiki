@@ -25,10 +25,6 @@
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| T | Use React to code the webpage | _Ruben and Samer_ | 30-10-2023|
-| T | Calculate and think about the costs of the project | _Alex_ | 30-10-2023|
-| T | Code the backend API in NodeJS | _Team / Scrum Master_ | 20-10-2023|
-
 | T | Work on the search bar in the webpage | _Samer_ | 30-10-2023|
 | T | Work on the categories page | _Samer_ | 30-10-2023|
 | T | Work on the recipes and ingredients pages | _Ruben and Samer_ | 30-10-2023|
