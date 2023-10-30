@@ -1,4 +1,4 @@
-# :pray: __HappyTummy Project Wiki__ :pray:
+# :smile: __HappyTummy Project Wiki__ :smile:
 ---
 ## Sprint Planning
 * [Sprint Plan 03-03-22](https://github.com/catalindoja/UDL_Software_EventsAndMoreG3/wiki/Sprint-Planning-03-03-2022)
