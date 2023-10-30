@@ -1,1 +1,1 @@
-© The HappyTummy Team (Catalin Doja, Ruben Martinez, Samer Youser & Alex Pelegrina)
+© The HappyTummy Team (Catalin Doja, Rubén Martínez, Samer Youser & Alex Pelegrina)
