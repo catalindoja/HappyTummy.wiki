@@ -11,7 +11,17 @@
 * [Daily Meeting: 09‐10‐2023](https://github.com/catalindoja/HappyTummy/wiki/Daily-Meeting:-09%E2%80%9010%E2%80%902023)
 * [Daily Meeting: 10‐10‐2023](https://github.com/catalindoja/HappyTummy/wiki/Daily-Meeting:-10%E2%80%9010%E2%80%902023)
 * [Daily Meeting: 11‐10‐2023](https://github.com/catalindoja/HappyTummy/wiki/Daily-Meeting:-11%E2%80%9010%E2%80%902023)
-
+* [Daily Meeting: 16‐10‐2023](https://github.com/catalindoja/HappyTummy/wiki/Daily-Meeting:-16%E2%80%9010%E2%80%902023)
+* [Daily Meeting: 17‐10‐2023](https://github.com/catalindoja/HappyTummy/wiki/Daily-Meeting:-17%E2%80%9010%E2%80%902023)
+* [Daily Meeting: 18‐10‐2023](https://github.com/catalindoja/HappyTummy/wiki/Daily-Meeting:-18%E2%80%9010%E2%80%902023)
+* [Daily Meeting: 21‐10‐2023](https://github.com/catalindoja/HappyTummy/wiki/Daily-Meeting:-21%E2%80%9010%E2%80%902023)
+* [Daily Meeting: 24‐10‐2023](https://github.com/catalindoja/HappyTummy/wiki/Daily-Meeting:-24%E2%80%9010%E2%80%902023)
+* [Daily Meeting: 25‐10‐2023](https://github.com/catalindoja/HappyTummy/wiki/Daily-Meeting:-25%E2%80%9010%E2%80%902023)
+* [Daily Meeting: 26‐10‐2023](https://github.com/catalindoja/HappyTummy/wiki/Daily-Meeting:-26%E2%80%9010%E2%80%902023)
+* [Daily Meeting: 27‐10‐2023](https://github.com/catalindoja/HappyTummy/wiki/Daily-Meeting:-27%E2%80%9010%E2%80%902023)
+* [Daily Meeting: 28‐10‐2023](https://github.com/catalindoja/HappyTummy/wiki/Daily-Meeting:-28%E2%80%9010%E2%80%902023)
+* [Daily Meeting: 29‐10‐2023](https://github.com/catalindoja/HappyTummy/wiki/Daily-Meeting:-29%E2%80%9010%E2%80%902023)
+* [Daily Meeting: 30‐10‐2023](https://github.com/catalindoja/HappyTummy/wiki/Daily-Meeting:-30%E2%80%9010%E2%80%902023)
 ---
 ## Sprint Review
 * [Sprint Review 30-10-2023](https://github.com/catalindoja/HappyTummy/wiki/Sprint-Review-30%E2%80%9010%E2%80%902023)
