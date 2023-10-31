@@ -14,7 +14,8 @@
 | Team | We had no time to implement the notifications of the product |  
 | Team | No implementation of barcode checking in order not to have repeated products from the same supermarket | 
 | Team | No display of user image on the profile page, single product and comments |
-| Team | No display of user image on the profile page, single product and comments |  
+| Team |  |  
+| Team |  |  
 
 
 ## Restrospective Actions
