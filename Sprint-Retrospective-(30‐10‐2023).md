@@ -43,7 +43,6 @@
 
 | Assistant  | Role  |  
 |---|---|
-|---|---|
 | Samer | Developer |   
 | Ruben |  Developer |  
 | Alex |  Developer |   
