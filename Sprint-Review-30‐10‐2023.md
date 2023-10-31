@@ -4,9 +4,7 @@
 
 | Action  | Brief Description  | Completed  
 |---|---|---|
-| The management department wants different ways to send bills | The deparment want to send the bills to clients |  Yes |
-| The management department wants a way to keep track of entrances sales  | The deparment need this to keep a track of the incomes and bills | Yes |
-| The clients of events and more want ads | The clients want us to show publicity for visitors on our page |  No |
+| The clients of events and more want ads |  |  No |
 
 
 
