@@ -39,10 +39,7 @@
 | Action 1 | Improve the optimisation and display of data for single product and single recipe pages |   
 | Action 2 | Confirmations and checks when publishing new products and recipes |
 | Action 3 | Security checks and users control |
-
-
-| Action 1 | Do the notifications for a future sprint |   
-
+| Action 4 | Improve optimization of the platform |
 
 
 ## Next Sprint Team Organization
