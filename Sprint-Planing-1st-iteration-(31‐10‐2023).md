@@ -20,3 +20,5 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 | Everyone |  Database schema modification to adapt to the client needs |
 | Everyone |  Picking of development technologies (react-bootstrap vs bootstrap, etc...) |  
 | Everyone |  Mobile application development |  
+| Everyone |  Mobile application low level prototype | 
+| Everyone |  Mobile application low level prototype | 
