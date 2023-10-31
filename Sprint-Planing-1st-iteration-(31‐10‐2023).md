@@ -1,4 +1,4 @@
-# Sprint Planing 1st iteration (04-10-2023)
+# Sprint Planing 1st iteration (31-10-2023)
 
 | Assistant  | Role  |  
 |---|---|
