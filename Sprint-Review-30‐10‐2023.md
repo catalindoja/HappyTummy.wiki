@@ -5,9 +5,8 @@
 | Action  | Brief Description  | Completed  
 |---|---|---|
 | The clients of events and more want ads |  |  No |
-|Navigation of the webpage||Mo|
---
-Documentation of the 1st sprint
+|Navigation of the webpage||No|
+Documentation of the 1st sprint||test|
 User profile
 Filters during search (categories)
 Products information retrieved with restful api
