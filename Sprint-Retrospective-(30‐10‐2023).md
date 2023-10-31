@@ -23,12 +23,13 @@
 | Team | No implementation of replying to comments |  
 | Team | No implementation of being able to modify personal profile fields or delete the user |  
 | Team | No implementation of comments, product references and allergies for recipes |
-| Team |  |  
+| Team | No full implementation of single recipe page (missing data) |  
 | Team | Poorly optimised product and recipe lateral menus (excessive reloads and repeated posts) |  
 | Team | Poorly optimised single product page (excessive waiting time to load all data) |  
-| Team |  |  
-| Team |  |  
-| Team |  |  
+| Team | No consideration of special diets that are not related to nutritional problems (e.g. vegetarian or vegan diet)|
+| Team | No implementation of ad monitoring and recommendations (payment plans) |  
+| Team | No implementation of fundamental checks when registering and logging in (confirm password, real name, case sensitive...). | 
+| Team | No chat implementation |  
 
 ## Restrospective Actions
 
