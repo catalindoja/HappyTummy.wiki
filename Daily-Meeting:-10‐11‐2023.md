@@ -20,6 +20,7 @@
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
 | T | Creation of the database tables | _Alex_ | 10-11-2023|
+| T | Thinking about the implementations of pages | _Alex_ | 10-11-2023|
 
 
 T: Task
