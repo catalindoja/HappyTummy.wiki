@@ -17,6 +17,7 @@
 | _P3_ | Fixes on single products and single recipes pages | _Ruben_ | _Some bad formatting issues to fix_|
 | _P4_ | Barcode scanner page coding | _Alex and Cata_ | _Work on the barcode scanner it also helped a ton in debugging the deployment issue_|
 | _P5_ | Translation of the app | _Samer_ | _Translating the app using i18n_|
+| _P6_ | Documentation | _Catalin_ | _Documentation of the sprint_|
 
 
 ## Actions
@@ -27,6 +28,7 @@
 | T | Code product and recipes CRUD and design | _Ruben_ | 20-11-2023|
 | T | Barcode scanner page coding | _Alex and Cata_ | 20-11-2023|
 | T | Translation of the app | _Samer_ | 20-11-2023|
+| T | Documentation | _Catalin_ | 20-11-2023|
 
 
 
