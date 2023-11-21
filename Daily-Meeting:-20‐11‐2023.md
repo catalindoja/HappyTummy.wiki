@@ -22,7 +22,7 @@
 |---|---|---|---|
 | T | Design of the app finishing touches (CSS) | _Samer_ | 22-11-2023|
 | T | Presentation of the sprint | _Ruben_ | 22-11-2023|
-| T | Barcode scanner page coding | _Alex and Cata_ | 22-11-2023|
+| T | Documentation | _Alex and Cata_ | 22-11-2023|
 
 
 
