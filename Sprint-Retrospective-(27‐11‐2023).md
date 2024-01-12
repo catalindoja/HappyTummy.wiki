@@ -1,4 +1,4 @@
-# Sprint 1 Retrospective (27-11-2023)
+# Sprint 2 Retrospective (27-11-2023)
 
 | Assistant  | Role  |  
 |---|---|
