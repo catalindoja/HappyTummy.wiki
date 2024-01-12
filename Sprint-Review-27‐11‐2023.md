@@ -62,7 +62,5 @@ For the conclusions we need to reflect improvement points reflected by our custo
 
 | Client Improvement  | Description |  
 |---|---|
-| Export graphics in CSV | The information of the graphics should be able to be exported in a CSV  |
-| Cancel option on post | Just in case the user pressed the post option by mistake or they change their mind, they should be able to cancel the action  |
-| Delete policy after 3-4 years | Think if the deletion policy is doable and a nice feature to have, in case of a positive answer we need to change the DB Schema to allow this feature |
-| Ask if you are sure to logout | A simple pop-up should ask the user if they want to log out  |
+| Finish doing the CRUD operation on the APP | We need the edit and the delete operations on the app  |
+| Overhaul the look of the app | The app colour scheme is not pleasing to the view, it should be remade  |
