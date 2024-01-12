@@ -1,4 +1,4 @@
-# Daily Meeting: 04-12-2023
+# Daily Meeting: 03-12-2023
 
 | Assistant  | Role  |  
 |---|---|
