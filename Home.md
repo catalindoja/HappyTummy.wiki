@@ -43,7 +43,11 @@
 ---
 ## Sprint Review
 * [Sprint Review 30-10-2023](https://github.com/catalindoja/HappyTummy/wiki/Sprint-Review-30%E2%80%9010%E2%80%902023)
+* [Sprint Review 27-11-2023](https://github.com/catalindoja/HappyTummy/wiki/Sprint-Review-27%E2%80%9011%E2%80%902023)
+* [Sprint Review 20-12-2023](https://github.com/catalindoja/HappyTummy/wiki/Sprint-Review-20%E2%80%9012%E2%80%902023)
 ---
 ## Sprint Retrospective
 * [Sprint Retrospective 30-10-2023](https://github.com/catalindoja/HappyTummy/wiki/Sprint-Retrospective-(30%E2%80%9010%E2%80%902023))
+* [Sprint Retrospective 27-11-2023](https://github.com/catalindoja/HappyTummy/wiki/Sprint-Retrospective-(27%E2%80%9011%E2%80%902023))
+* [Sprint Retrospective 20-12-2023](https://github.com/catalindoja/HappyTummy/wiki/Sprint-Retrospective-(20%E2%80%9012%E2%80%902023))
 
